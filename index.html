@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meu Portfólio Tech</title>
+    <style>
+      /* Variáveis de Cores (Paleta Preto, Branco e Cinza) */
+        :root {
+            --bg-color: #ffffff;
+            --text-color: #1a1a1a;
+            --card-bg: #ffffff;
+            --accent: #000000;
+            --border-radius: 8px;
+        }
+
+        /* Configurações Gerais */
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            color: var(--text-color);
+            background-color: var(--bg-color);
+        }
+
+        /* ----------------------------------- */
+        /* ANIMAÇÃO DE ENTRADA (FADE-IN)       */
+        /* ----------------------------------- */
+        @keyframes fadeIn {
+            from { 
+                opacity: 0; 
+                transform: translateY(30px); 
+            }
+            to { 
+                opacity: 1; 
+                transform: translateY(0); 
+            }
+        }
+
+        /* Cabeçalho */
+        header {
+            background-color: var(--accent);
+            color: #ffffff;
+            text-align: center;
+            padding: 4rem 1rem;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 2.5rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        header p {
+            color: #cccccc;
+            font-style: italic;
+            font-size: 1.1rem;
+        }
+
+        /* Container das Seções */
+        section {
+            padding: 2rem;
+            max-width: 800px;
+            margin: 2rem auto;
+            background: var(--card-bg);
+            border-radius: var(--border-radius);
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.08);
+            border: 1px solid #e0e0e0;
+            
+            /* Aplica a animação com um estado inicial invisível */
+            animation: fadeIn 0.8s ease-out backwards;
+        }
+
+        /* Efeito Cascata: Cada seção entra com um pequeno atraso */
+        section#sobre { animation-delay: 0.2s; }
+        section#habilidades { animation-delay: 0.4s; }
+        section#projetos { animation-delay: 0.6s; }
+        section#contato { animation-delay: 0.8s; }
+
+        h2 {
+            color: var(--accent);
+            border-bottom: 3px solid var(--accent);
+            padding-bottom: 0.5rem;
+            display: inline-block;
+            text-transform: uppercase;
+            font-size: 1.5rem;
+        }
+
+        /* ----------------------------------- */
+        /* EFEITOS HOVER (INTERAÇÃO COM MOUSE) */
+        /* ----------------------------------- */
+
+        /* Habilidades */
+        .skills-list {
+            list-style: none;
+            padding: 0;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skills-list li {
+            background: var(--card-bg);
+            color: var(--accent);
+            border: 2px solid var(--accent);
+            padding: 0.5rem 1.2rem;
+            border-radius: 30px;
+            font-weight: bold;
+            transition: all 0.3s ease; /* Suaviza a mudança de cor e tamanho */
+        }
+
+        .skills-list li:hover {
+            background: var(--accent);
+            color: #ffffff;
+            transform: scale(1.1); /* Dá um zoom de 10% */
+        }
+
+        /* Projetos */
+        .projects-list {
+            list-style: none;
+            padding: 0;
+        }
+
+        .project-card {
+            background: var(--bg-color);
+            padding: 1.5rem;
+            margin-bottom: 1.5rem;
+            border-left: 6px solid var(--accent);
+            border-radius: 0 var(--border-radius) var(--border-radius) 0;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .project-card:hover {
+            transform: translateX(10px); /* Empurra o card levemente para a direita */
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.15);
+        }
+
+        .project-card h3 {
+            margin-top: 0;
+            color: var(--accent);
+        }
+
+        .project-card a {
+            display: inline-block;
+            margin-top: 10px;
+            padding: 8px 16px;
+            background-color: transparent;
+            color: var(--accent);
+            text-decoration: none;
+            border: 2px solid var(--accent);
+            font-weight: bold;
+            border-radius: 4px;
+            transition: background-color 0.3s, color 0.3s;
+        }
+
+        .project-card a:hover {
+            background-color: var(--accent);
+            color: #ffffff;
+        }
+
+        /* Contato */
+        .contact-links {
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .contact-links a {
+            color: #ffffff;
+            background-color: var(--accent);
+            padding: 10px 20px;
+            text-decoration: none;
+            font-weight: bold;
+            border-radius: 5px;
+            border: 2px solid var(--accent);
+            transition: all 0.3s ease;
+        }
+
+        .contact-links a:hover {
+            background-color: var(--bg-color);
+            color: var(--accent);
+        }
+
+        /* ----------------------------------- */
+        /* RESPONSIVIDADE (CELULARES)          */
+        /* ----------------------------------- */
+        @media (max-width: 600px) {
+            section {
+                padding: 1.5rem;
+                margin: 1rem;
+            }
+            header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+
+<!-- HTML para baixo -->
+</head>*
+<body>
+
+    <header>
+    <h1>Portfólio de André Santos</h1>
+        <p>Desenvolvedor(a) Web em Formação</p>
+    </header>
+
+    <section id="sobre">
+        <h2>Quem Sou Eu</h2>
+        <p>Olá! Sou estudante do curso de Desenvolvimento de Sistemas. Tenho grande paixão por tecnologia e busco minha primeira oportunidade como desenvolvedor júnior/estagiário. Meu objetivo é criar soluções eficientes e aprender continuamente.</p>
+    </section>
+
+    <section id="habilidades">
+        <h2>Habilidades</h2>
+        <p>Tecnologias que estudo e domino:</p>
+        <ul class="skills-list">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Git/GitHub</li>
+        </ul>
+    </section>
+
+    <section id="projetos">
+        <h2>Projetos</h2>
+        <ul class="projects-list">
+            <li class="project-card">
+                <h3>Calculadora Web</h3>
+                <p>Uma calculadora responsiva feita com HTML, CSS e JavaScript.</p>
+                <a href="https://github.com/D33KK0/PA-2-SEMESTRE/tree/atividade-1/atividade-1" target="_blank">Ver no GitHub</a>
+            </li>
+            <li class="project-card">
+                <h3>Projeto pessoal</h3>
+                <p>Projeto pessoal: Site de namoro para minha namorada.</p>
+                <a href="https://2604date.netlify.app/" target="_blank">Ver Demonstração</a>
+            </li>
+        </ul>
+    </section>
+
+    <section id="contato">
+        <h2>Contato</h2>
+        <p>Vamos conversar? Me encontre nas redes abaixo:</p>
+        <div class="contact-links">
+            <a href="LINK_DO_SEU_LINKEDIN" target="_blank">LinkedIn</a>
+            <a href="https://github.com/D33KK0" target="_blank">GitHub</a>
+            <a href="mailto:andresantos241@hotmail.com">E-mail</a>
+        </div>
+    </section>
+
+</body>
+</html>
